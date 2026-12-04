@@ -25,7 +25,7 @@ window.APPS = [
     name: "Helpdesk",
     description: "Applicazione per la gestione delle richieste di assistenza: consente di creare, assegnare e monitorare le segnalazioni. Il pulsante reindirizza all'applicazione esterna: https://angelapedicinidev-portfolio.vercel.app/helpdesk.",
     url: "https://angelapedicinidev-portfolio.vercel.app/helpdesk",
-    repo: "https://github.com/",
+    repo: "https://github.com/angelapedicini/helpdesk",
     status: "Online",
     tags: [
       { name: "Next.js", url: "https://nextjs.org/docs" },
