@@ -5,7 +5,7 @@
 window.APPS = [
   {
     name: "Helpdesk",
-    description: "Piattaforma per la gestione completa delle richieste di assistenza: consente di creare, assegnare e monitorare le segnalazioni durante tutte le fasi del processo, fino alla loro risoluzione. Il pulsante dedicato permette di accedere direttamente all'applicazione, disponibile all'indirizzo https://angelapedicinidev-portfolio.vercel.app/helpdesk.",
+    description: "Applicazione per la gestione delle richieste di assistenza: consente di creare, assegnare e monitorare le segnalazioni. Il pulsante reindirizza all'applicazione esterna: https://angelapedicinidev-portfolio.vercel.app/helpdesk.",
     url: "https://angelapedicinidev-portfolio.vercel.app/helpdesk",
     repo: "https://github.com/",
     status: "Online",
